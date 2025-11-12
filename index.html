@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PinchPalette - Control background colors with hand gestures using TensorFlow.js hand pose detection. Point with your index finger to navigate, pinch to select colors."
+    />
+    <meta
+      name="keywords"
+      content="hand gesture, color picker, tensorflow, hand pose detection, interactive UI, touchless control"
+    />
+    <meta name="author" content="Your Name" />
+    <title>PinchPalette - Hand Gesture Color Controller</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="buttons-container">
+        <button
+          class="color-btn"
+          data-color="#FF6B6B"
+          style="background-color: #ff6b6b"
+        ></button>
+        <button
+          class="color-btn"
+          data-color="#4ECDC4"
+          style="background-color: #4ecdc4"
+        ></button>
+        <button
+          class="color-btn"
+          data-color="#45B7D1"
+          style="background-color: #45b7d1"
+        ></button>
+        <button
+          class="color-btn"
+          data-color="#96CEB4"
+          style="background-color: #96ceb4"
+        ></button>
+        <button
+          class="color-btn"
+          data-color="#FFEAA7"
+          style="background-color: #ffeaa7"
+        ></button>
+        <button
+          class="color-btn"
+          data-color="#DFE6E9"
+          style="background-color: #dfe6e9"
+        ></button>
+        <button
+          class="color-btn"
+          data-color="#A29BFE"
+          style="background-color: #a29bfe"
+        ></button>
+        <button
+          class="color-btn"
+          data-color="#FD79A8"
+          style="background-color: #fd79a8"
+        ></button>
+      </div>
+
+      <div class="camera-container">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas"></canvas>
+        <div class="status" id="status">Loading...</div>
+      </div>
+
+      <div class="instructions">
+        <h2>Instructions</h2>
+        <p>👋 Make a pinch gesture (touch thumb and index finger)</p>
+        <p>🎨 Move your pinch over a color button to change the background</p>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-core"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-converter"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/hand-pose-detection"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

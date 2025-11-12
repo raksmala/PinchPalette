@@ -1,0 +1,32 @@
+{
+  "name": "pinchpalette",
+  "version": "1.0.0",
+  "description": "Control background colors with hand gestures using TensorFlow.js hand pose detection. Point with your index finger to navigate, pinch to select colors.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve -l 3000 ."
+  },
+  "keywords": [
+    "hand-gesture",
+    "tensorflow",
+    "hand-pose-detection",
+    "mediapipe",
+    "computer-vision",
+    "touchless-interface",
+    "gesture-recognition",
+    "interactive-ui",
+    "color-picker",
+    "machine-learning"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/pinchpalette.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/pinchpalette/issues"
+  },
+  "homepage": "https://github.com/yourusername/pinchpalette#readme"
+}
